@@ -1,5 +1,5 @@
 [versions]
-exposed = "1.6.1"
+exposed = "1.6.2"
 
 [libraries]
 bson = { module = "org.mongodb:bson", version = "5.17.0" }
